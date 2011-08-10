@@ -1,0 +1,10 @@
+The QDB module retrieves quotes from [http://qdb.us].
+
+== Commands ==
+=== qdb===
+'''USAGE:''' <code>qdb <quote ID></code>
+
+Retrieve the quote with the given ID from qdb.us and reply with it (with some HTML->plain text conversions done). Will reply with an error if the quote does not exist on qdb.us or if the site was unreachable.
+
+== See also ==
+* [[Modules/Bash]], similar functionality for bash.org
