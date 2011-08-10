@@ -1,0 +1,10 @@
+The Bash module retrieves quotes from [http://bash.org].
+
+== Commands ==
+=== bash ===
+'''USAGE:''' <code>bash <quote ID></code>
+
+Retrieve the quote with the given ID from bash.org and reply with it (with some HTML->plain text conversions done). Will reply with an error if the quote does not exist on bash.org or if the site was unreachable.
+
+== See also ==
+* [[Modules/QDB]], similar functionality for qdb.us
