@@ -1,0 +1,19 @@
+The Aviation module provides aviation-related functionality. For now this is just METARs and TAFs (aviation weather stuff); some of the other aviation functionality from the original infobot wasn't kept.
+
+== Commands ==
+=== metar ===
+'''USAGE:''' <code>metar <airport code></code>
+
+Get the most recent METAR for the given airport code. Codes should be the four-letter ICAO code, but the code will try treating three-letter codes as either a US or Canadian airport, depending. Replies with the raw METAR (no decoding).
+
+Note that many small airports will not have METARs available, since a METAR is built from weather observations at the airport, and many small airports do not have the necessary weather recording/reporting equipment.
+
+=== taf ===
+'''USAGE:''' <code>tag <airport code></code>
+
+Get the most recent TAF for the given airport code.  Codes should be the four-letter ICAO code, but the code will try treating three-letter codes as either a US or Canadian airport, depending. Replies with the raw TAF (no decoding).
+
+Not all airports will have TAFs available; many airports which have METARs will not have TAFs. This is because the TAF is not made automatically, like a METAR; it is made by an actual person and applies to a very small area around the airport.
+
+== See also ==
+* [[Modules/Weather]], for more generally-readable weather information
