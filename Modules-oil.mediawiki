@@ -1,0 +1,7 @@
+The Oil module provides a way for getting the current price of a barrel of oil, from [http://howmuchisoil.com howmuchisoil.com].
+
+== Commands ==
+=== how much is oil ===
+'''USAGE:''' <code>how much is oil</code>
+
+Replies with the current price (and amount change and percent change) of a barrel of oil.
