@@ -1,0 +1,7 @@
+The DNS module provides a simple hostname-to-IP lookup.
+
+== Commands ==
+=== host ===
+'''USAGE:''' <code>host <hostname></code>
+
+Looks up the IP address for <code><hostname></code>. If it is found, replies with the IP; otherwise, replies with an error.
