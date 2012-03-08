@@ -1,3 +1,5 @@
+* [[Perl module dependencies]], a list of all the Perl modules the bot uses
+
 == Modules ==
 * [[Modules/Access|Access]]
 * [[Modules/Aviation|Aviation]]
