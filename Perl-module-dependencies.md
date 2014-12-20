@@ -1,7 +1,7 @@
 This is a list of the Perl modules that are required by the bot.
 
 # Required for core bot
-* DBI and DBD::Pg (Ubunti package: libdbd-pg-perl)
+* DBI and DBD::Pg (Ubuntu package: libdbd-pg-perl)
 * File::Copy
 * File::Spec
 * Getopt::Long
