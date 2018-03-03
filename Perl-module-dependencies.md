@@ -15,7 +15,6 @@ This is a list of the Perl modules that are required by the bot.
 # Required by modules
 * Encode (used by: Translate)
 * Graph (used by: Convert; Ubuntu package: libgraph-perl)
-* HTML::TreeBuilder::XPath (used by: StockQuote; Ubuntu package: libhtml-treebuilder-xpath-perl)
 * HTTP::Entities (used by: Bash, ExchangeRates, QDB; Ubuntu package: libhtml-parser-perl)
 * HTTP::Request (used by: ExchangeRates, ShortenURL, StockQuote, Translate)
 * JSON (used by: ShortenURL; Ubuntu package: libjson-perl)
@@ -23,6 +22,7 @@ This is a list of the Perl modules that are required by the bot.
 * LWP::UserAgent (used by: Aviation, Bash, ExchangeRates, QDB, ShortenURL, StockQuote, Translate; Ubuntu package: libwww-perl)
 * Socket (used by: DNS)
 * URI::Escape (used by: ShortenURL, Translate)
+* Web::Query (used by: StockQuote; Ubuntu package: libweb-query-perl)
 * XML::Simple (used by: ExchangeRates, Translate, Weather; Ubuntu package: libxml-simple-perl)
 
 # Optional
